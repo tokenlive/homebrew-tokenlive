@@ -19,10 +19,10 @@ class Tokenlive < Formula
 
   if Hardware::CPU.intel?
     url "https://github.com/tokenlive/tokenlive-standalone/releases/download/v1.0.7/tokenlive-1.0.7-darwin-amd64.tar.gz"
-    sha256 "3937a42295a0f371b67e54d3ff414fdd8edf99f4034a531da79754db133b8a1a"
+    sha256 "c17a6367545e64202ad53d1bd235e305efb06a92c299236dc83cd2d12ccd44f9"
   else
     url "https://github.com/tokenlive/tokenlive-standalone/releases/download/v1.0.7/tokenlive-1.0.7-darwin-arm64.tar.gz"
-    sha256 "7d6b2efdf05f66ebde9f3b5f80470d678db7f8e086f6e8ce33859fdf04c8f83d"
+    sha256 "eaa196a1bedf7d4c176c68a6b3caf7a078ad0d2f0b6b590ee8cef4e72f1ad205"
   end
 
   def install
