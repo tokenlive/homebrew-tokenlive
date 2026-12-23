@@ -14,15 +14,15 @@
 class Tokenlive < Formula
   desc "TokenLive all-in-one LLM API gateway and admin console"
   homepage "https://github.com/tokenlive/tokenlive-standalone"
-  version "1.1.0"
+  version "1.2.0"
   license "Apache-2.0"
 
   if Hardware::CPU.intel?
-    url "https://github.com/tokenlive/tokenlive-standalone/releases/download/v1.1.0/tokenlive-1.1.0-darwin-amd64.tar.gz"
-    sha256 "9ad66ef6bfb3f303e734102861d37cfbe5a65d161662881bb32fbc4ffadcbe06"
+    url "https://github.com/tokenlive/tokenlive-standalone/releases/download/v1.2.0/tokenlive-1.2.0-darwin-amd64.tar.gz"
+    sha256 "14ae23fec24355eeec0b8b9012dd7b6a6d2adcb48098a503a37197c4d6bcb529"
   else
-    url "https://github.com/tokenlive/tokenlive-standalone/releases/download/v1.1.0/tokenlive-1.1.0-darwin-arm64.tar.gz"
-    sha256 "fdda36000a59f1155b0ed7044a5929c52ebf333d23d23217659e9a6a76b3d84f"
+    url "https://github.com/tokenlive/tokenlive-standalone/releases/download/v1.2.0/tokenlive-1.2.0-darwin-arm64.tar.gz"
+    sha256 "e33eecca2c1b0587dc0b30b43348b7688f02fe5e05686b09f722d1a73241fb17"
   end
 
   def install
